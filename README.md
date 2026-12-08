@@ -4,6 +4,8 @@ A Superhuman-style, keyboard-driven inbox for LinkedIn DMs. New messages arrive 
 
 A clean, standalone copy of tooling I built for my own work, broken out so anyone can use it.
 
+![Inbox Pilot in mock mode: triaged DMs on the left, the conversation and Claude's draft on the right](docs/screenshot.png)
+
 > **Nothing is sent without a human by default.** Read the [safety](#safety) section before connecting a real account.
 
 ## How it works
